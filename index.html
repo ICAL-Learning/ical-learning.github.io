@@ -18,8 +18,8 @@
     </title>
     <link rel="icon" href="images/memory.png" type="image/png">
     <link rel="stylesheet" href="./bulma.min.css" />
-    <link rel="stylesheet" href=".bulma-carousel.min.css" />
-    <link rel="stylesheet" href=".bulma-slider.min.css" />
+    <link rel="stylesheet" href="./bulma-carousel.min.css" />
+    <link rel="stylesheet" href="./bulma-slider.min.css" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
@@ -58,7 +58,6 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title></title>
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#f5ece5">
     <link rel="mask-icon" href="safari-pinned-tab.svg" color="#276FBF">
     <meta name="msapplication-TileColor" content="#276FBF">
@@ -1008,7 +1007,7 @@
                 </div>
                 <p align="justify">Large-scale generative language and vision-language models (LLMs and VLMs) excel in few-shot learning but require high-quality demonstrations. We propose In-Context Abstraction Learning (ICAL), enabling VLM agents to transform suboptimal trajectories into high-quality training data through self-reflection and human feedback. Given imperfect task demonstrations, a VLM abstracts trajectories into generalized strategies and action annotations by correcting inefficiencies and annotating cognitive abstractions: causal relationships, object state changes, temporal subgoals, and task-relevant visual elements. These annotations are iteratively refined through human feedback during execution in similar environments. The resulting examples significantly improve decision-making when used for retrieval-augmented generation or fine-tuning. As the agent's example library grows, it becomes more efficient at abstracting new examples, requiring less human feedback and fewer environment interactions. ICAL achieves state-of-the-art results across multiple benchmarks. In TEACh dialogue-based instruction following, combining fine-tuning and retrieval on ICAL examples outperforms raw human demonstrations and expert examples by 17.5\% in goal-condition success. In VisualWebArena, retrieval-augmented GPT-4V with ICAL improves task success 1.6x, while fine-tuned Qwen2-VL achieves 2.8x improvement over the base model. In Ego4D action forecasting, we surpass few-shot GPT-4V and remain competitive with supervised models. Our approach scales 2x better than raw demonstrations and significantly reduces manual prompt engineering requirements.
                 </p>
-                <div class="w3-center" style="width: 100%;"><img
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458"
                     style="width: 30%" src="images/white_space.jpg"></div>
                 <hr>
                 </div>
@@ -1083,9 +1082,9 @@
                 <br>
                 <!-- <div class="w3-center" style="width: 70%"><img src="images/Figure2_method.jpg"></div> -->
                 <div class="w3-center" style="width: 100%; margin-left: auto; margin-right: auto;">
-                    <img src="images/Figure2_method.jpg">
+                    <img loading="lazy" width="3925" height="1017" src="images/Figure2_method.jpg">
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <hr>
                 <div class="w3-center">
                     <h2>Retrieval Augmented Generation (RAG) and Supervised Fine-tuning (SFT) using Abstracted Examples</h2>
@@ -1119,9 +1118,9 @@
                 </div>
                 <!-- <div class="w3-center" style="width: 70%"><img src="images/Figure2_method.jpg"></div> -->
                 <div class="w3-center" style="width:50%; margin-left: auto; margin-right: auto;">
-                    <img src="images/Figure_deployNew1.jpg">
+                    <img loading="lazy" width="832" height="422" src="images/Figure_deployNew1.jpg">
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <hr>
                 <div class="w3-center">
                     <h2>Results</h2>
@@ -1131,7 +1130,7 @@
                     <h5>TEACh: Household Instruction Following</h5>
                 </div>
                 <p>Below are results on the TEACh household instruction following validation unseen dataset. <b>ICAL examples significantly improves on the state-of-the-art by 12.6% in goal-condition success</b>, outperforming agents that use the raw visual demonstrations as in context examples without abstraction learning. The left plot displays <b>Goal Condition Success</b> and the right plot displays <b>Success Rate</b>.</p>
-                <div class="w3-center" style="width: 100%;"><img style="width: 80%" src="images/instruction_following_success.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="4866" height="2167" style="width: 80%" src="images/instruction_following_success.jpg"></div>
                 <br>
                 <div class="w3-center">
                     <h5>VisualWebArena: Autonomous Visual Web Agents</h5>
@@ -1140,7 +1139,7 @@
                 SoM (Koh et. Al., 2023) on the VisualWebArena benchmark</b>, improving from 14.3% to 22.7% in average success rate. The baseline utilizes GPT4V with few-shot hand-designed examples and set of
                 marks image prompting.</p>
                 <!-- <div class="w3-center" style="width: 100%;"><img style="width: 50%" src="images/VWA_plots.jpg"></div> -->
-                <div class="w3-center" style="width: 100%;"><img style="width: 70%" src="images/VWA_results.png"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1642" height="1292" style="width: 70%" src="images/VWA_results.png"></div>
                 <br>
                 <div class="w3-center">
                     <h5>Ego4D: Video Action Forecasting</h5>
@@ -1148,8 +1147,8 @@
                 <p>ICAL demonstrates superior performance on Ego4D
                 action anticipation compared to hand-written few-shot GPT4V that uses chain of thought. ICAL also remains competitive with the fully supervised
                 baseline (grauman et. Al., 2022) despite using 639x less training data.</p>
-                <div class="w3-center" style="width: 100%; padding-left: 70px;"><img style="width: 50%" src="images/video_forecasting_website.jpg"></div>
-                <div class="w3-center" style="width: 100%;"><img
+                <div class="w3-center" style="width: 100%; padding-left: 70px;"><img loading="lazy" width="1570" height="1111" style="width: 50%" src="images/video_forecasting_website.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458"
                     style="width: 30%" src="images/white_space.jpg"></div>
                 <hr>
                 <br>
@@ -1162,12 +1161,12 @@
                 </div>
                 <p>ICAL scales 2x better than raw human demonstrations. ICAL shows <b>continual improvements in TEACh unseen success rate</b> with more examples learned. Our method benefits from even a small amount of examples learned, with an improvement of an absolute 14.7% success rate over chain-of-thought prompting with just 10 examples learned.</p>
                 <div class="w3-center">
-                <video width="40%" playsinline autoplay muted loop>
+                <video controls playsinline muted loop preload="none" poster="images/posters/scaling.webp" width="40%" style="aspect-ratio: 1 / 1;">
                     <source src="images/output_video_plot (4).mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <p>*values interpolated for visualization</p>
-                <div class="w3-center" style="width: 100%;"><img style="width: 100%" src="images/scaling_plots.png"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="2608" height="890" style="width: 100%" src="images/scaling_plots.png"></div>
                 </div>
                 <br>
                 <div class="w3-center">
@@ -1177,7 +1176,7 @@
                 examples processed, the model requires significantly fewer environment steps (436±88
                 vs. 267±43, p=0.0143) and human feedbacks (0.74±0.17 vs. 0.21±0.08, p=0.0089)
                 per example.</p>
-                <div class="w3-center" style="width: 100%;"><img style="width: 40%" src="images/reduced_human_effort.png"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="814" height="1272" style="width: 40%" src="images/reduced_human_effort.png"></div>
                 <br>
                 <div class="w3-center">
                     <h5>LoRA finetuning on ICAL examples complements retrieval</h5>
@@ -1185,13 +1184,13 @@
                 <p><b>In TEACh, using GPT3.5, the most notable advancement was achieved when LoRA fine-tuning was combined with retrieval-augmented generation</b>, achieving a
                 Success rate of 35.4% and a sub-task score of 55.9%. This demonstrate that consolidating the learned examples through
                 fine-tuning, particularly when integrated with retrieval processes through in-context learning, improves performance.</p>
-                <div class="w3-center" style="width: 100%;"><img style="width: 80%" src="images/finetuning_plots.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="4787" height="2045" style="width: 80%" src="images/finetuning_plots.jpg"></div>
                 <br>
                 <div class="w3-center">
                     <h5>What's Important: Abstractions or Human-In-The-Loop?</h5>
                 </div>
                 <p>Our ablations reveal the importance of both the offline and human-in-the-loop abstraction making for performance.</p>
-                <div class="w3-center" style="width: 100%;"><img style="width: 50%" src="images/ablation_plots.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="2741" height="1778" style="width: 50%" src="images/ablation_plots.jpg"></div>
 <!-- 
                 <div id="layout">
                     <div id="textBlock" style="width: 40%; float: left;">Your text goes here</div>
@@ -1199,10 +1198,10 @@
                     <div id="container" style="width: 40%; float: left; height: 600px; overflow-y: auto;">
                     </div>
                 </div> -->
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <div class="w3-center">
                     <h4>Human-in-the-loop demo video on web navigation</h2>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/nnngPSYk6mg?si=1TzElGiDFx6nqoPk"
+                <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/nnngPSYk6mg?si=1TzElGiDFx6nqoPk"
                     title="YouTube video player" frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -1214,7 +1213,7 @@
                 </div>
                 <p>Below we show examples of the raw trajectories obtained from human or agent demonstrations, and the ICAL examples with optimized actions and programs of thought on the right. Click on a task tab to show the example before and after applying ICAL. You can scroll to view the full examples.</p>
                 
-                <div class="w3-center" style="width: 50%;"><img style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
+                <div class="w3-center" style="width: 50%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                 
                 <div class="w3-center">
                     <h4>TEACh: Household Instruction Following</h4>
@@ -1230,80 +1229,80 @@
                 </div>
 
                 <div id="Tab1" class="tabcontent" style="max-height: 550px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Agent Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="6240" height="480"
                             src="images/teach_images/interaction_video_baa4e99d8931aaa1_07e0.tfd_baa4e99d8931aaa1_07e0.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b></div>
                     <div class="w3-center" style="width: 20%; float: left; height: 40px; padding-top: 20px;"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted Example</b></div>
                     <div id="textBlockTab1" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img src="images/ICAL_arrow.jpg" class="nopadimg"></div>
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108" src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab1" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 2</div>
                 </div>
                 
                 <div id="Tab2" class="tabcontent" style="max-height: 550px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Agent Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="9120" height="480"
                             src="images/teach_images/interaction_video_f79c6594b742b28e_31a6.tfd_f79c6594b742b28e_31a6.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b></div>
                     <div class="w3-center" style="width: 20%; float: left; height: 40px; padding-top: 20px;"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted Example</b></div>
                     <div id="textBlockTab2" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 2</div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab2" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                 </div>
                 
                 <div id="Tab3" class="tabcontent" style="max-height: 550px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Agent Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="13920" height="480"
                             src="images/teach_images/interaction_video_250ea89c821ebbf2_2500.tfd_250ea89c821ebbf2_2500.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b></div>
                     <div class="w3-center" style="width: 20%; float: left; height: 40px; padding-top: 20px;"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted Example</b></div>
                     <div id="textBlockTab3" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 3</div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab3" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                 </div>
 
                 <div id="Tab4" class="tabcontent" style="max-height: 550px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Agent Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="6720" height="480"
                             src="images/teach_images/interaction_video_717112cc2f4e5c47_d55b.tfd_717112cc2f4e5c47_d55b.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b></div>
                     <div class="w3-center" style="width: 20%; float: left; height: 40px; padding-top: 20px;"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted Example</b></div>
                     <div id="textBlockTab4" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 3</div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab4" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                 </div>
 
                 <div id="Tab5" class="tabcontent" style="max-height: 550px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Agent Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="9120" height="480"
                             src="images/teach_images/interaction_video_f79c6594b742b28e_31a6.tfd_f79c6594b742b28e_31a6.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b></div>
                     <div class="w3-center" style="width: 20%; float: left; height: 40px; padding-top: 20px;"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted Example</b></div>
                     <div id="textBlockTab5" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 3</div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab5" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                     
@@ -1329,15 +1328,15 @@
                 </div>
                 
                 <div id="Tab6" class="tabcontent_vwa" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 210px; padding-right: 10px;"><b>Webpage image:</b></div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 70%; float: left; padding-left: 10px; padding-right: 10px; overflow-y: auto; max-height: 300px;">
-                        <img src="images/vwa_images/image_classifieds_172.png" class="nopadimg">
+                        <img loading="lazy" width="1280" height="2048" src="images/vwa_images/image_classifieds_172.png" class="nopadimg">
                     </div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1345,7 +1344,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab6" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <!-- <div style="width: 20%; float: left; padding-top: 200px; padding-right: 10px;"><img
                             style="padding-bottom: 30px;" src="images/ICAL_arrow.jpg" class="nopadimg"><b>Webpage:</b><img style="width: 100%" src="images/vwa_images/image_classifieds_172.png" class="nopadimg"></div> -->
@@ -1357,15 +1356,15 @@
                 </div>
                 
                 <div id="Tab7" class="tabcontent_vwa" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 210px; padding-right: 10px;"><b>Webpage image:</b></div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 70%; float: left; padding-left: 10px; padding-right: 10px; overflow-y: auto; max-height: 300px;">
-                        <img src="images/vwa_images/image_classifieds_40.png" class="nopadimg">
+                        <img loading="lazy" width="1280" height="2048" src="images/vwa_images/image_classifieds_40.png" class="nopadimg">
                     </div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1373,7 +1372,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab7" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <!-- <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
                             src="images/ICAL_arrow.jpg" class="nopadimg"><b>Webpage:</b><img style="width: 100%" src="images/vwa_images/image_classifieds_40.png" class="nopadimg"></div> -->
@@ -1384,15 +1383,15 @@
                 </div>
                 
                 <div id="Tab8" class="tabcontent_vwa" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 210px; padding-right: 10px;"><b>Webpage image:</b></div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 70%; float: left; padding-left: 10px; padding-right: 10px; overflow-y: auto; max-height: 300px;">
-                        <img src="images/vwa_images/image_reddit_28_2.png" class="nopadimg">
+                        <img loading="lazy" width="1280" height="2048" src="images/vwa_images/image_reddit_28_2.png" class="nopadimg">
                     </div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1400,7 +1399,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab8" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <!-- <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
                             src="images/ICAL_arrow.jpg" class="nopadimg"><b>Webpage:</b><img style="width: 100%" src="images/vwa_images/image_reddit_28_2.png" class="nopadimg"></div> -->
@@ -1411,15 +1410,15 @@
                 </div>
                 
                 <div id="Tab9" class="tabcontent_vwa" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 210px; padding-right: 10px;"><b>Webpage image:</b></div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 70%; float: left; padding-left: 10px; padding-right: 10px; overflow-y: auto; max-height: 300px;">
-                        <img src="images/vwa_images/image_reddit_70_2.png" class="nopadimg">
+                        <img loading="lazy" width="1280" height="2048" src="images/vwa_images/image_reddit_70_2.png" class="nopadimg">
                     </div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1427,7 +1426,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab9" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <!-- <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
                             src="images/ICAL_arrow.jpg" class="nopadimg"><b>Webpage:</b><img style="width: 100%" src="images/vwa_images/image_reddit_70_2.png" class="nopadimg"></div> -->
@@ -1438,15 +1437,15 @@
                 </div>
                 
                 <div id="Tab10" class="tabcontent_vwa" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 210px; padding-right: 10px;"><b>Webpage image:</b></div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 70%; float: left; padding-left: 10px; padding-right: 10px; overflow-y: auto; max-height: 300px;">
-                        <img src="images/vwa_images/image_shopping_190_0.png" class="nopadimg">
+                        <img loading="lazy" width="1280" height="2048" src="images/vwa_images/image_shopping_190_0.png" class="nopadimg">
                     </div>
-                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 15%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 15%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1454,7 +1453,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab10" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <!-- <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
                             src="images/ICAL_arrow.jpg" class="nopadimg"><b>Webpage:</b><img style="width: 100%" src="images/vwa_images/image_shopping_190_0.png" class="nopadimg"></div> -->
@@ -1485,10 +1484,10 @@
                 </div>
                 
                 <div id="Tab11" class="tabcontent_ego" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="2304" height="768"
                             src="images/images1.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
@@ -1497,7 +1496,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab11" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab11" style="width: 40%; float: left; height: 600px; overflow-y: auto;">Text for Tab 2</div>
                     <!-- <div id="textBlockTab11" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div> -->
@@ -1512,10 +1511,10 @@
                 </div>
                 
                 <div id="Tab12" class="tabcontent_ego" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img src="images/images2.png"
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="2304" height="768" src="images/images2.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1523,7 +1522,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab12" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab12" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                     <!-- <div class="w3-center" style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Saved Image:</b></div>
@@ -1532,10 +1531,10 @@
                 </div>
                 
                 <div id="Tab13" class="tabcontent_ego" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img src="images/images3.png"
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="2304" height="768" src="images/images3.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1543,7 +1542,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab13" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab13" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                     <!-- <div class="w3-center" style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Saved Image:</b></div>
@@ -1552,10 +1551,10 @@
                 </div>
                 
                 <div id="Tab14" class="tabcontent_ego" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img src="images/images4.png"
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="2304" height="768" src="images/images4.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1563,7 +1562,7 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab14" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab14" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                     <!-- <div class="w3-center" style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Saved Image:</b></div>
@@ -1572,10 +1571,10 @@
                 </div>
                 
                 <div id="Tab15" class="tabcontent_ego" style="max-height: 600px; overflow-y: auto;">
-                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img
+                    <div class="w3-center" style="width: 20%; float: left; padding-left: 10px; padding-right: 10px; opacity: 0.0;"><img loading="lazy" width="1620" height="458"
                             style="width: 30%" src="images/white_space.jpg" class="nopadimg"></div>
                     <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Video:</b></div>
-                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img src="images/images5.png"
+                    <div style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="2304" height="768" src="images/images5.png"
                             class="nopadimg"></div>
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>Raw Demonstration</b>
                     </div>
@@ -1583,14 +1582,14 @@
                     <div class="w3-center" style="width: 40%; float: left; height: 40px; padding-top: 20px;"><b>ICAL Abstracted
                             Example</b></div>
                     <div id="textBlockTab15" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
-                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img
+                    <div style="width: 20%; float: left; padding-top: 250px; padding-left: 10px; padding-right: 10px;"><img loading="lazy" width="314" height="108"
                             src="images/ICAL_arrow.jpg" class="nopadimg"></div>
                     <div id="containerTab15" style="width: 40%; float: left; height: 600px; overflow-y: auto;"></div>
                     <!-- <div class="w3-center" style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><b>Saved Image:</b></div>
                                     <div class="w3-center" style="width: 100%; float: left; padding-left: 10px; padding-right: 10px;"><img
                                             style="width: 30%" src="images/vwa_images/image_shopping_190_0.png" class="nopadimg"></div> -->
                 </div>
-                <div class="w3-center" style="width: 100%;"><img
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458"
                     style="width: 30%" src="images/white_space.jpg"></div>   
                 <hr>
                 <div class="w3-center">
@@ -1600,29 +1599,29 @@
                 <div class="w3-center">
                     <p><b>Instruction:</b> Find me powder to make the beverage that is the same as the picture:
                     </p>
-                    <img style="width: 15%; vertical-align: bottom;" src="images/matcha_image_website.jpg">
+                    <img loading="lazy" width="1263" height="1893" style="width: 15%; vertical-align: bottom;" src="images/matcha_image_website.jpg">
                 </div>
                 <br>
                 <div class="w3-center">
-                <video controls muted autoplay loop width="60%">
+                <video controls playsinline muted loop preload="none" poster="images/posters/shopping-296.webp" width="60%" style="aspect-ratio: 16 / 9;">
                     <source src="images/shopping_296Agent.mp4" type="video/mp4">
                     <source src="movie.ogg" type="video/ogg">
                     Your browser does not support the video tag.
                 </video>
                 <!-- <img style="width: 10%; vertical-align: top;" src="images/matcha_image_website.jpg"> -->
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <div class="w3-center">
                     <p><b>Instruction:</b> What is the email of the seller of the red pallete on this page?</p>
                 </div>
                 <div class="w3-center">
-                    <video controls muted autoplay loop width="60%">
+                    <video controls playsinline muted loop preload="none" poster="images/posters/classifieds-50.webp" width="60%" style="aspect-ratio: 16 / 9;">
                         <source src="images/class_50Agent.mp4" type="video/mp4">
                         <source src="movie.ogg" type="video/ogg">
                         Your browser does not support the video tag.
                     </video>
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <div class="w3-center">
                     <h4>Human-in-the-Loop Demo</h4>
                 </div>
@@ -1631,13 +1630,13 @@
                     comes out to less than $43?</p>
                 </div>
                 <div class="w3-center">
-                    <video controls muted autoplay loop width="60%">
+                    <video controls playsinline muted loop preload="none" poster="images/posters/shopping-272.webp" width="60%" style="aspect-ratio: 16 / 9;">
                         <source src="images/Shopping_272Final.mp4" type="video/mp4">
                         <source src="movie.ogg" type="video/ogg">
                         Your browser does not support the video tag.
                     </video>
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <div class="w3-center">
                     <p><b>Instruction:</b> &lt;Driver&gt; hello. &lt;Driver&gt; task please. &lt;Commander&gt; We have a lot to do! Hello! &lt;Commander&gt; We
                     need to wash a mug and fill it with coffee. &lt;Driver&gt; ok. &lt;Commander&gt; The mug is on the island on a plate.
@@ -1650,13 +1649,13 @@
                     great day! &lt;Driver&gt; done. &lt;Driver&gt; thank.</p>
                 </div>
                 <div class="w3-center">
-                    <video controls muted autoplay loop width="40%">
+                    <video controls playsinline muted loop preload="none" poster="images/posters/teach-sandwich.webp" width="40%" style="aspect-ratio: 1 / 1;">
                         <source src="images/output0_movie_FINAL_success_True_33058982c98c2919_9452.tfd_33058982c98c2919_9452.mp4" type="video/mp4">
                         <source src="movie.ogg" type="video/ogg">
                         Your browser does not support the video tag.
                     </video>
                 </div>
-                <div class="w3-center" style="width: 100%;"><img style="width: 30%" src="images/white_space.jpg"></div>
+                <div class="w3-center" style="width: 100%;"><img loading="lazy" width="1620" height="458" style="width: 30%" src="images/white_space.jpg"></div>
                 <div class="w3-center">
                     <p><b>Instruction:</b> &lt;Commander&gt; boil whole potatoes in water. &lt;Driver&gt; hello. &lt;Commander&gt; potato. &lt;Commander&gt; hi.
                     &lt;Commander&gt; it's in the lower drawer to the left of the cooking stove. &lt;Driver&gt; the knife? &lt;Commander&gt;
@@ -1664,7 +1663,7 @@
                     &lt;Commander&gt; awesome. task complete.</p>
                 </div>
                 <div class="w3-center">
-                    <video controls muted autoplay loop width="40%">
+                    <video controls playsinline muted loop preload="none" poster="images/posters/teach-potatoes.webp" width="40%" style="aspect-ratio: 1 / 1;">
                         <source src="images/output0_movie_FINAL_success_True_f739111c57090fa0_911d.tfd_f739111c57090fa0_911d.mp4"
                             type="video/mp4">
                         <source src="movie.ogg" type="video/ogg">
@@ -2063,7 +2062,6 @@
     });
 
 </script>
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 
